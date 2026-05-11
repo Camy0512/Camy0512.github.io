@@ -1,13 +1,267 @@
-<!DOCTYPE html>
-<html>
-
+<!doctype html>
+<html lang="en">
 <head>
-    <title>Camy0512</title>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Fashion design portfolio of Nguyen Dan Ngoc Thuy." />
+  <title>Nguyen Dan Ngoc Thuy — Fashion Designer Portfolio</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
 </head>
-
 <body>
-    <h1>Hello, this is my GitHub Page!</h1>
-    <p>Website is working.</p>
-</body>
+  <header class="site-header" aria-label="Main navigation">
+    <a class="brand" href="#top" aria-label="Go to top">DNT</a>
+    <button class="menu-btn" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav id="site-nav" class="site-nav">
+      <a href="#about">About</a>
+      <a href="#project-1">Project 01</a>
+      <a href="#project-2">Project 02</a>
+      <a href="#project-3">Project 03</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
 
+  <main id="top">
+    <!-- HERO / PAGE 1 STYLE -->
+    <section class="hero page-section">
+      <div class="hero-image frame-white">
+        <img src="assets/images/hero-cover.jpg" alt="Fashion photoshoot behind-the-scenes" />
+      </div>
+      <div class="hero-title-wrap">
+        <h1 class="vertical-title">Portfolio</h1>
+        <p class="hero-name">Nguyen Dan Ngoc Thuy</p>
+      </div>
+    </section>
+
+    <!-- LARGE OPENING IMAGES / PAGE 2-3 STYLE -->
+    <section class="page-section grey-page opening-gallery" aria-label="Opening studio gallery">
+      <img class="opening-img" src="assets/images/opening-studio-01.jpg" alt="Studio photoshoot garment image" />
+    </section>
+
+    <section class="page-section grey-page opening-gallery opening-gallery-dark" aria-label="Second opening studio image">
+      <img class="opening-img" src="assets/images/opening-studio-02.jpg" alt="Dark studio garment image" />
+    </section>
+
+    <!-- CONTACT / LOGO PAGE -->
+    <section id="contact" class="page-section contact-page">
+      <div class="logo-mark" aria-label="DNT logo">DNT</div>
+      <div class="contact-card">
+        <p><strong>Nguyen Dan Ngoc Thuy</strong> - Fashion Designer</p>
+        <p>Email: <a href="mailto:camynguyen0512@gmail.com">camynguyen0512@gmail.com</a></p>
+        <p>Instagram: <a href="https://www.instagram.com/camyyngg/" target="_blank" rel="noreferrer">@camyyngg</a></p>
+        <p>LinkedIn: <a href="#" aria-label="Replace this with her LinkedIn profile link">Camy Nguyen</a></p>
+      </div>
+    </section>
+
+    <!-- TABLE OF CONTENTS / PAGE 5 STYLE -->
+    <section class="page-section toc-page">
+      <h2>About me</h2>
+      <div class="toc-grid">
+        <div>
+          <h3>PROJECT 01</h3>
+          <a href="#project-1-intro">Introduction 01</a>
+          <a href="#project-1-designs">Designs 01</a>
+          <a href="#project-1-development">Development 01</a>
+          <a href="#project-1-materials">Materials 01</a>
+          <a href="#project-1-photos">Photos 01</a>
+        </div>
+        <div>
+          <h3>PROJECT 02</h3>
+          <a href="#project-2">Sketch 02</a>
+          <a href="#project-2-detail">Detail zoom 02</a>
+          <a href="#project-2-specs">POM and Specs 02</a>
+        </div>
+        <div>
+          <h3>PROJECT 03</h3>
+          <a href="#project-3-intro">Introduction 03</a>
+          <a href="#project-3-process">Pre-Production Process 03</a>
+          <a href="#project-3-fabric">Fabric and Tag 03</a>
+          <a href="#project-3-designs">Designs 03</a>
+          <a href="#project-3-photos">Photos 03</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT / PAGE 6 STYLE -->
+    <section id="about" class="page-section about-page">
+      <h2 class="huge-title">About me</h2>
+      <div class="about-layout">
+        <img src="assets/images/about-portrait.jpg" alt="Portrait of Nguyen Dan Ngoc Thuy" />
+        <div class="about-copy">
+          <p class="name-line">Nguyen Dan Ngoc Thuy</p>
+          <p>Fashion design student based in Montreal, currently studying at LaSalle College.</p>
+          <p>I focus on minimal and contemporary design, exploring clean silhouettes, and neutral tones.</p>
+          <p>I am passionate about developing collections that merge strong construction with a clear and modern visual identity, preparing myself for the evolving fashion industry.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- COLOR PHOTO COLLAGE / PAGE 7 STYLE -->
+    <section class="page-section grey-page two-photo-page">
+      <img src="assets/images/red-studio-left.jpg" alt="Warm red photoshoot image one" />
+      <img src="assets/images/red-studio-right.jpg" alt="Warm red photoshoot image two" />
+    </section>
+
+    <!-- PROJECT 1 -->
+    <section id="project-1" class="page-section project-cover">
+      <div class="cover-bar">
+        <h2>Project 1</h2>
+        <p>Baroque Future collection</p>
+      </div>
+      <img class="wide-art" src="assets/images/project1-lineup.jpg" alt="Baroque Future collection lineup" />
+    </section>
+
+    <section id="project-1-intro" class="page-section text-block-page project1-intro">
+      <div class="title-tile"><h2>Baroque Future</h2></div>
+      <div class="body-tile">
+        <p>Baroque Future is a sculptural exploration of contrast and form, inspired by baroque shoulder construction, pleats, and precise techno-flash cuts. This collection bridges theatrical elegance with bold minimalism.</p>
+        <p>Each piece embodies power, grace, and a quiet sense of rebellion. Historical beauty is stripped to its essence and reassembled with clarity for a refined, enduring future.</p>
+      </div>
+      <div class="designer-tile">Designer: Nguyen Dan Ngoc Thuy</div>
+    </section>
+
+    <section id="project-1-designs" class="page-section look-page beige-page">
+      <figure>
+        <img src="assets/images/project1-look-01.jpg" alt="Look 1 technical drawing" />
+        <figcaption>Look 1</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/images/project1-look-02.jpg" alt="Look 2 technical drawing" />
+        <figcaption>Look 2</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/images/project1-look-03.jpg" alt="Look 3 technical drawing" />
+        <figcaption>Look 3</figcaption>
+      </figure>
+    </section>
+
+    <section id="project-1-development" class="page-section look-page dark-page">
+      <figure>
+        <img src="assets/images/project1-dark-look-01.jpg" alt="Dark Look 1 drawing" />
+        <figcaption>Look 1</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/images/project1-dark-look-02.jpg" alt="Dark Look 2 drawing" />
+        <figcaption>Look 2</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/images/project1-dark-look-03.jpg" alt="Dark Look 3 drawing" />
+        <figcaption>Look 3</figcaption>
+      </figure>
+    </section>
+
+    <section id="project-1-materials" class="page-section materials-page">
+      <div class="swatches" aria-label="Color swatches">
+        <span style="--swatch:#9572b4">#9572b4</span>
+        <span style="--swatch:#e999c1">#e999c1</span>
+        <span style="--swatch:#a2decc">#a2decc</span>
+        <span style="--swatch:#f05224">#f05224</span>
+        <span style="--swatch:#89c66f">#89c66f</span>
+      </div>
+      <h2>Materials</h2>
+      <img class="fabric" src="assets/images/project1-material-fabric.jpg" alt="Black fabric sample" />
+      <img class="zipper" src="assets/images/project1-material-zipper.jpg" alt="Zipper and trims" />
+      <p class="material-note">65% Polyester 35% Cotton</p>
+    </section>
+
+    <section id="project-1-photos" class="page-section collage-page project1-photos">
+      <img src="assets/images/project1-photo-01.jpg" alt="Baroque Future photoshoot one" />
+      <img src="assets/images/project1-photo-02.jpg" alt="Baroque Future photoshoot two" />
+      <img src="assets/images/project1-photo-03.jpg" alt="Baroque Future photoshoot three" />
+    </section>
+
+    <!-- PROJECT 2 -->
+    <section id="project-2" class="page-section project-cover simple-cover">
+      <div class="cover-bar">
+        <h2>Project 2</h2>
+        <p>Tailor Jacket Techpack Project</p>
+      </div>
+    </section>
+
+    <section id="project-2-detail" class="page-section techpack-page techpack-1">
+      <img src="assets/images/project2-sketch-front.jpg" alt="Tailor jacket front sketch" />
+      <img src="assets/images/project2-sketch-back.jpg" alt="Tailor jacket back sketch" />
+      <img src="assets/images/project2-reference.jpg" alt="Tailor jacket reference photos" />
+      <div class="block dark-block"></div>
+    </section>
+
+    <section class="page-section techpack-page techpack-2">
+      <img src="assets/images/project2-detail-zoom.jpg" alt="Tailor jacket detail zoom" />
+      <img src="assets/images/project2-pocket-collar.jpg" alt="Pocket and collar details" />
+      <div class="block side-block"></div>
+    </section>
+
+    <section id="project-2-specs" class="page-section techpack-page techpack-3">
+      <img src="assets/images/project2-spec-table.jpg" alt="POM and specification table" />
+      <img src="assets/images/project2-measurements.jpg" alt="Jacket measurement diagrams" />
+    </section>
+
+    <!-- PROJECT 3 -->
+    <section id="project-3" class="page-section project-cover">
+      <div class="cover-bar">
+        <h2>Project 3</h2>
+        <p>Quite Form collection</p>
+      </div>
+      <img class="wide-art" src="assets/images/project3-lineup.jpg" alt="Quite Form collection lineup" />
+    </section>
+
+    <section id="project-3-intro" class="page-section project3-intro">
+      <div class="project3-title">Quite Form</div>
+      <div class="project3-copy">
+        <p>My collection Quite Form comes from the idea of creating clothing that feels calm, soft, and protective. I was inspired by the movement of nature, soft shapes, and minimalist architecture.</p>
+        <p>The neutral forms helped me imagine garments that do not cling tightly to the body, but instead give space, comfort, and quiet confidence.</p>
+      </div>
+      <img class="mood mood-1" src="assets/images/project3-mood-01.jpg" alt="Quite Form moodboard image one" />
+      <img class="mood mood-2" src="assets/images/project3-mood-02.jpg" alt="Quite Form moodboard image two" />
+      <img class="mood mood-3" src="assets/images/project3-mood-03.jpg" alt="Quite Form moodboard image three" />
+      <aside class="palette-side">
+        <span style="--swatch:#4a3f37">Seal Brown</span>
+        <span style="--swatch:#d4ae63">Dark Yellow</span>
+        <span style="--swatch:#231f20">Black</span>
+      </aside>
+    </section>
+
+    <section id="project-3-process" class="page-section process-page">
+      <article>
+        <h3>Transparent Layering (Sheer/Organza Overlay)</h3>
+        <p>I developed a two-layer garment construction using a solid base fabric underneath and a sheer organza or nylon layer on top. This manipulation creates depth, shadow, and subtle visual distortion.</p>
+      </article>
+      <img src="assets/images/project3-process-01.jpg" alt="Transparent fabric process sample" />
+      <article>
+        <h3>Volumetric Sleeve Manipulation</h3>
+        <p>I explored fullness manipulation by gathering lightweight fabric into a fixed circular opening. This technique creates a controlled balloon volume and a sculptural sleeve.</p>
+      </article>
+      <img src="assets/images/project3-process-02.jpg" alt="Volumetric sleeve sample" />
+    </section>
+
+    <section id="project-3-fabric" class="page-section tag-page">
+      <img class="tag-logo" src="assets/images/project3-label-logo.jpg" alt="DNT label dimensions" />
+      <img class="fabric-stack" src="assets/images/project3-fabric-stack.jpg" alt="Fabric color stack" />
+      <img class="hangtag-1" src="assets/images/project3-hangtag-01.jpg" alt="Hangtag sample one" />
+      <img class="hangtag-2" src="assets/images/project3-hangtag-02.jpg" alt="Hangtag sample two" />
+      <div class="price-tag">
+        <div class="mini-logo">DNT</div>
+        <p>10 / M</p>
+        <p>Balloon-Sleeve Shirt</p>
+        <p>$150.00</p>
+        <p>Made in Canada</p>
+        <p>Dark Brown</p>
+        <p>DNT-SS25-TOP-0101</p>
+        <div class="barcode"></div>
+      </div>
+    </section>
+
+    <section id="project-3-photos" class="page-section collage-page project3-photos">
+      <img src="assets/images/project3-photo-01.jpg" alt="Quite Form photoshoot one" />
+      <img src="assets/images/project3-photo-02.jpg" alt="Quite Form photoshoot two" />
+      <img src="assets/images/project3-photo-03.jpg" alt="Quite Form photoshoot three" />
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Nguyen Dan Ngoc Thuy. Portfolio website.</p>
+    <a href="#top">Back to top</a>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
 </html>
